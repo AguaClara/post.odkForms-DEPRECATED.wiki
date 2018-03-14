@@ -1,6 +1,4 @@
-# Welcome to post.odkForms!
-
-**GETTING STARTED TUTORIAL:** 
+# **GETTING STARTED TUTORIAL:** 
 
 By the end of this tutorial, you will be able to… 
 * Create a form standard

@@ -1,6 +1,4 @@
-# **GETTING STARTED TUTORIAL:** 
-
-By the end of this tutorial, you will be able to… 
+\By the end of this tutorial, you will be able to… 
 * Create a form standard
 * Fill a form, created by a form standard
 * Upload the form onto the development server.

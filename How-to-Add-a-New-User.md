@@ -1,5 +1,3 @@
-# How to Add a new User
-
 ## Things to be Familiar With
 ### plantParameters.csv
 * Located in the post.odkForms github

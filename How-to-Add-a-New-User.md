@@ -41,3 +41,53 @@ Remember this password! We will be storing it in the aggregate_Users.csv, plantP
 * Open aggregate_Users.csv
 * Navigate to the "Usarios de las plantas" sheet on the bottom of the excel. 
 * Add the new plant under "Planta" and add the new generated password under "Contrasena".
+
+### Change the Current Form Version
+
+In order to upload the new plantParameters.csv onto the server, you also need
+to upload the current (or new if that is the case) form. If you are uploading
+a current form, you need to:
+1. Open the file and navigate to the settings sheet.
+2. Replace the current version number with a new one 
+3. Use XLSform Offline to convert the form to an xml
+* The format is: yearmonthday**versionnumber** ex: 20180321**05** 
+
+*Make sure you increment the version number each time you change it.*
+
+### Upload and Test
+
+1. Log onto the development server
+2. Go to the Form Management tab and select Add New Form
+3. Upload your form xml file
+4. In the Optional Media file(s), pick you plantParameters.csv and hit Upload!
+
+#### Adding to the Server
+1. After it successfully uploads, go to the SiteAdmin tab.
+2. Scroll down to the Add Users box and type in the new usernames
+3. Once that is done, enter the password for each of them by clicking change password
+
+#### Test it
+Use your app and log in using a new user that you added. Make sure the form 
+works and that everything is there. 
+
+### Push onto the Development Branch
+If you are sure that everything works, push the files you changed onto the development branch. 
+
+### Merge onto the Master Branch
+Use Github to merge the development branch onto the master branch by...
+1. Go to the development branch
+2. Click **New pull request**
+3. Make sure it looks like
+
+ base: master <- compare: development.
+
+4. Type a title and description for the pull request
+5. Click **Create pull request**
+
+
+*Only merge onto the master branch if you are sure the form is functioning properly and has no errors!*
+
+### Put on the Production Server
+Similarly, upload the changed forms like how you did it for the development server
+
+*WARNING: this will affect the form that the operators are currently using at this moment. If there is a problem with it, please contact your advisor immediately*

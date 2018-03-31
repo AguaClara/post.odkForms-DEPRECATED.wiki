@@ -24,7 +24,7 @@ Learn more [here](http://xlsform.org/)
 Name of the plant should be in camelCase
 * Go to 
 [password generator](https://passwordsgenerator.net/?length=7&symbols=0&numbers=1&lowercase=1&uppercase=0&similar=1&ambiguous=0&client=1&autoselect=0)
-
+* Click "Generate Password". (Do not touch any of the conditions; we have already set them)
 Remember this password! We will be storing it in the aggregate_Users.csv, plantParameters.csv, and on the aggregate server.
 
 ### Updating the plantParameters.csv

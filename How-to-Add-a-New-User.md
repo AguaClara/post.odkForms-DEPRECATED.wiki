@@ -22,13 +22,8 @@ Learn more [here](http://xlsform.org/)
 ## Steps to Adding a User:
 ### Create a Password for the New Plant
 Name of the plant should be in camelCase
-1. Go to 
-[password generator](https://passwordsgenerator.net/)
-2. Set password length to 7
-3. Include numbers
-4. Include lowercase characters
-5. Exclude similar characters
-6. Generate on your device (do NOT send across the internet)
+* Go to 
+[password generator](https://passwordsgenerator.net/?length=7&symbols=0&numbers=1&lowercase=1&uppercase=0&similar=1&ambiguous=0&client=1&autoselect=0)
 
 Remember this password! We will be storing it in the aggregate_Users.csv, plantParameters.csv, and on the aggregate server.
 
@@ -54,7 +49,7 @@ a current form, you need to:
 
 *Make sure you increment the version number each time you change it.*
 
-### Upload and Test
+### Upload 
 
 1. Log onto the development server
 2. Go to the Form Management tab and select Add New Form
@@ -65,6 +60,7 @@ a current form, you need to:
 1. After it successfully uploads, go to the SiteAdmin tab.
 2. Scroll down to the Add Users box and type in the new usernames
 3. Once that is done, enter the password for each of them by clicking change password
+4. Click "Data Collector" for the new plant added.
 
 #### Test it
 Use your app and log in using a new user that you added. Make sure the form 

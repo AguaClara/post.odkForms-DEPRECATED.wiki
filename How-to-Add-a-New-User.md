@@ -24,7 +24,8 @@ Learn more [here](http://xlsform.org/)
 ## Steps to Adding a User:
 ### Create a Password for the New Plant
 Name of the plant should be in camelCase
-Go to [password generator](https://passwordsgenerator.net/?length=7&symbols=0&numbers=1&lowercase=1&uppercase=0&similar=1&ambiguous=0&client=1&autoselect=0). Do not change any of the settings for the password generator; keep them as is.
+
+Go to [password generator](https://passwordsgenerator.net/?length=7&symbols=0&numbers=1&lowercase=1&uppercase=0&similar=1&ambiguous=0&client=1&autoselect=0). Do not change any of the settings for the password generator. Keep them as is!
 
 Remember this password! We will be storing it in the aggregate_Users.csv, plantParameters.csv, and on the aggregate server.
 

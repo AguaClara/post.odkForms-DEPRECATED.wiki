@@ -1,3 +1,5 @@
+# How to Add a User
+
 ## Things to be Familiar With
 ### plantParameters.csv
 * Located in the post.odkForms github
@@ -6,7 +8,7 @@ data is located. The form reads data from this to format questions.
 
 ### aggregate_Users
 * Located in the POST Google Drive.
-* This excel contains two sheets: **aggregate_users.csv** and **Usarios de las plantas** 
+* This excel contains two sheets: **aggregate_users.csv** and **Usarios de las plantas**
 * The **aggregate_users.csv** acts as the Users & Capabilities page
 * The **Usarios de las plantas** acts as the official passwords page. This contains the definitive list of usernames and passwords that the operators use! This is linked to the POST website under "instalar post datos".
 
@@ -22,9 +24,8 @@ Learn more [here](http://xlsform.org/)
 ## Steps to Adding a User:
 ### Create a Password for the New Plant
 Name of the plant should be in camelCase
-* Go to 
-[password generator](https://passwordsgenerator.net/?length=7&symbols=0&numbers=1&lowercase=1&uppercase=0&similar=1&ambiguous=0&client=1&autoselect=0)
-* Click "Generate Password". (Do not touch any of the conditions; we have already set them)
+Go to [password generator](https://passwordsgenerator.net/?length=7&symbols=0&numbers=1&lowercase=1&uppercase=0&similar=1&ambiguous=0&client=1&autoselect=0). Do not change any of the settings for the password generator; keep them as is.
+
 Remember this password! We will be storing it in the aggregate_Users.csv, plantParameters.csv, and on the aggregate server.
 
 ### Updating the plantParameters.csv
@@ -34,8 +35,9 @@ Remember this password! We will be storing it in the aggregate_Users.csv, plantP
 
 ### Updating the aggregate_Users.csv
 * Open aggregate_Users.csv
-* Navigate to the "Usarios de las plantas" sheet on the bottom of the excel. 
+* Navigate to the "Usarios de las plantas" sheet on the bottom of the excel.
 * Add the new plant under "Planta" and add the new generated password under "Contrasena".
+
 
 ### Change the Current Form Version
 
@@ -43,13 +45,13 @@ In order to upload the new plantParameters.csv onto the server, you also need
 to upload the current (or new if that is the case) form. If you are uploading
 a current form, you need to:
 1. Open the file and navigate to the settings sheet.
-2. Replace the current version number with a new one 
+2. Replace the current version number with a new one
 3. Use XLSform Offline to convert the form to an xml
-* The format is: yearmonthday**versionnumber** ex: 20180321**05** 
+* The format is: yearmonthday**versionnumber** ex: 20180321**05**
 
 *Make sure you increment the version number each time you change it.*
 
-### Upload 
+### Upload and Test
 
 1. Log onto the development server
 2. Go to the Form Management tab and select Add New Form
@@ -60,14 +62,13 @@ a current form, you need to:
 1. After it successfully uploads, go to the SiteAdmin tab.
 2. Scroll down to the Add Users box and type in the new usernames
 3. Once that is done, enter the password for each of them by clicking change password
-4. Click "Data Collector" for the new plant added.
 
 #### Test it
-Use your app and log in using a new user that you added. Make sure the form 
-works and that everything is there. 
+Use your app and log in using a new user that you added. Make sure the form
+works and that everything is there.
 
 ### Push onto the Development Branch
-If you are sure that everything works, push the files you changed onto the development branch. 
+If you are sure that everything works, push the files you changed onto the development branch.
 
 ### Merge onto the Master Branch
 Use Github to merge the development branch onto the master branch by...

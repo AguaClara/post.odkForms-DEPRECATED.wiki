@@ -1,7 +1,5 @@
 A resource for operators to learn about the machinery and find the information needed for the form. 
 
-## A resource for operators to learn about the machinery and find the information needed for the form.
-
 ### Flow Rate
 
 ### CDC Slider Position

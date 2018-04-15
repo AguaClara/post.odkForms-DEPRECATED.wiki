@@ -8,7 +8,7 @@ A resource for operators to learn about the machinery and find the information n
 
 ### Raw water, settled water and filtered water turbidity
 
-### Water level in filters
+### Water level in filter entrance box
 
 ### Raw water pH, Temperature, and Conductivity
 
